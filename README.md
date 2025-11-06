@@ -23,15 +23,7 @@ It allows users to browse products by category, search items, and manage a shopp
 ---
 
 ## 🌐 Live Demo
-[View Project](https://magical-parfait-931753.netlify.app/))
+[View Project](https://magical-parfait-931753.netlify.app/)
 
 ---
-
-## 📸 Screenshots
-*(Add your screenshots here — for example)*  
-[ShopEase Screenshot]("![Screenshot_6-11-2025_135854_.jpeg…]")
-
-
----
-
 ⭐ *"ShopEase — Simple. Fast. Modern Shopping Experience."*
